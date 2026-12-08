@@ -38,11 +38,11 @@ export function Hero() {
               Jenix Heights
             </p>
             <h1 className="mt-5 font-display text-[clamp(2.1rem,4.2vw,3.25rem)] leading-[1.08] font-light text-cocoa">
-              A bold 23-storey landmark in Mahim West
+              23 storeys of distinctive architecture in Mahim West
             </h1>
             <div className="mx-auto mt-6 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent" />
             <p className="mx-auto mt-6 max-w-sm text-[15px] leading-[1.75] text-cocoa-soft">
-              Studio to 3 BHK sea-view residences with a rooftop pool and café, two minutes from Mahim station.
+              From studio to 1+1 BHK Jodi sea-view residences, two minutes from Mahim station.
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <EnquiryButton intent="general" source="hero" className={btn.primary}>

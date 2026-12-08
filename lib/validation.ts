@@ -7,7 +7,7 @@ export const CONFIGURATION_OPTIONS = [
   "Studio (1 RK)",
   "1 BHK",
   "2 BHK",
-  "3 BHK (Jodi)",
+  "1+1 Jodi",
   "Not sure yet",
 ] as const;
 

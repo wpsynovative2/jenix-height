@@ -22,16 +22,15 @@ export function Highlights() {
       <div className="bg-silk-texture">
         <div className="mx-auto grid max-w-6xl items-stretch gap-8 px-6 py-14 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1.25fr)] md:gap-14 md:py-0">
           <h2 data-reveal="title" className={`${headingClass} self-center text-cocoa-soft md:py-14 md:text-center`}>
-            Architecture beyond the horizon
+            Architecture that welcomes the sea
           </h2>
           <div data-reveal="grow-y" className="hidden w-16 bg-rust [--reveal-duration:1.6s] md:block" aria-hidden="true" />
           <p
             data-reveal="up"
             className="self-center text-[15.5px] leading-[1.85] text-cocoa-soft [--reveal-delay:0.3s] md:py-14 md:text-base"
           >
-            The lines of Jenix Heights are not merely designed to be seen; they are engineered to shape experiences.
-            Balancing light, space and uninterrupted continuity, this is architecture designed for tomorrow, yet created
-            to carry lasting meaning.
+            Drawing inspiration from the sea&apos;s continuous movement, the architecture embraces flowing contours and
+            graceful curves, bringing a sense of fluidity to the city&apos;s skyline.
           </p>
         </div>
       </div>

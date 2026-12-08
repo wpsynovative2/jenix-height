@@ -29,7 +29,7 @@ export function About() {
       </div>
 
       <div className="bg-ivory px-7 py-20 sm:px-12 lg:px-20 lg:py-28">
-        <h2 data-reveal="title" className={`${headingClass} max-w-xl text-cocoa-soft`}>Building homes, not just buildings</h2>
+        <h2 data-reveal="title" className={`${headingClass} max-w-xl text-cocoa-soft`}>A promise, carried forward</h2>
 
         <div className="mt-12 grid gap-10 xl:grid-cols-[minmax(0,17rem)_minmax(0,1fr)]">
           <figure>
@@ -57,14 +57,8 @@ export function About() {
 
           <div data-reveal="up" className="max-w-[36rem] space-y-5 [--reveal-delay:0.2s] text-[15.5px] leading-[1.85] text-cocoa-soft md:text-base">
             <p>
-              In 2001, Mr. Mohammed Afzal Masalawala founded Alif Constructions in South Mumbai with a simple yet
-              profound vision: to build homes, not just buildings. He was more than a pioneer in real estate; he was a
-              man of absolute integrity.
-            </p>
-            <p>
-              His son Amaan now carries that legacy forward as Director of Jenix Group and Alif Constructions. Jenix
-              Heights is their landmark residential project in the heart of Mahim West: sea-view residences with
-              world-class amenities, at prices that remain genuinely achievable.
+              Since 2001, Alif Constructions has held to one belief: a home is built on trust before it is built on
+              stone. Under Amaan Afzal Masalawala, that belief now rises in Jenix Heights.
             </p>
 
             <div className="pt-6">

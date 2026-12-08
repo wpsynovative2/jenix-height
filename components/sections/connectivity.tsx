@@ -37,12 +37,11 @@ export function Connectivity() {
 
         <div>
           <h2 data-reveal="title" className={`${headingClass} text-cocoa-soft`}>
-            Seamlessly connected, centrally positioned
+            The city, on your terms
           </h2>
           <p data-reveal="up" className="[--reveal-delay:0.2s] mt-6 max-w-xl text-[15.5px] leading-[1.85] text-cocoa-soft md:text-base">
-            Jenix Heights sits at the crossroads of convenience, with Mahim station a two-minute walk away. Mumbai&apos;s
-            key business districts and lifestyle destinations are within easy reach, so connectivity becomes part of
-            everyday life.
+            Rail, metro and sea link sit close at hand, placing the city&apos;s business districts and lifestyle
+            destinations within effortless reach.
           </p>
 
           <h3 data-reveal="up" className="mt-14 font-display text-[1.7rem] text-cocoa">

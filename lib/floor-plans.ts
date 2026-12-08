@@ -39,7 +39,7 @@ export type Room = { name: string; size: string };
 
 export type Unit = {
   no: string;
-  type: "Studio" | "1 BHK" | "2 BHK" | "3 BHK";
+  type: "Studio" | "1 BHK" | "2 BHK" | "1+1 Jodi";
   /** value for the enquiry form's configuration field */
   configuration: string;
   carpet: number;
@@ -154,7 +154,7 @@ export const PLAN_OPTIONS: PlanOption[] = [
   {
     id: "option-03",
     name: "Option 03",
-    mix: "A 3 BHK Jodi and two 1 BHK homes",
+    mix: "A 1+1 Jodi flat and two 1 BHK homes",
     image: option03Plan,
     units: [
       {
@@ -179,8 +179,8 @@ export const PLAN_OPTIONS: PlanOption[] = [
       },
       {
         no: "03",
-        type: "3 BHK",
-        configuration: "3 BHK (Jodi)",
+        type: "1+1 Jodi",
+        configuration: "1+1 Jodi",
         carpet: 847,
         rooms: [r("Living and dining", "10′1″ × 13′3″"), r("Kitchen (avg.)", "9′10″ × 9′4″"), r("Bedroom", "16′1″ × 11′0″"), r("Bedroom", "12′4″ × 7′9″"), r("Bedroom", "10′4″ × 8′10″"), r("Toilet", "6′9″ × 3′9″"), r("Toilet", "6′8″ × 3′9″"), r("Toilet", "7′0″ × 3′7″")],
         points: BLOCK.AB,

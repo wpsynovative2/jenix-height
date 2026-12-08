@@ -29,11 +29,10 @@ export function Amenities() {
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 py-24 md:px-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20 lg:py-32">
         <div className="flex min-w-0 flex-col">
           <h2 data-reveal="title" className={`${headingClass} text-ivory`}>
-            Life finds its rhythm
+            Leisure, refined
           </h2>
           <p data-reveal="up" className="mt-6 max-w-md text-[15.5px] leading-[1.85] text-ivory/80 [--reveal-delay:0.2s]">
-            In spaces shaped by fluidity and grace, every amenity is placed where it is most enjoyed: the pool, café and
-            fire-pit lounge on the roof, and a welcoming lobby at the entrance.
+            Here, amenities are woven into the art of living, a harmonious rhythm of rest, leisure and togetherness.
           </p>
 
           <div

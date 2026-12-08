@@ -57,7 +57,7 @@ export const HIGHLIGHTS: { icon: HighlightIcon; title: string; text: string }[] 
   { icon: "lobby", title: "Marble entrance lobby", text: "Cove-lit sculpted ceiling, concierge desk and lounge." },
   { icon: "lift", title: "Three lifts on every floor", text: "A passenger lift, a fire lift and a fire-evacuation lift." },
   { icon: "shield", title: "Fire smoke-check lobby", text: "A protected lobby at the stair core on each floor." },
-  { icon: "join", title: "Jodi homes", text: "Two adjoining homes combine into a 3 BHK of 847 sq.ft." },
+  { icon: "join", title: "Jodi homes", text: "Two adjoining 1+1 BHK Jodi flats combine into a spacious residence." },
   { icon: "train", title: "2 minutes to Mahim station", text: "Western and Harbour line trains, 0.5 km away." },
 ];
 
@@ -153,9 +153,9 @@ export const CONFIGURATIONS: Configuration[] = [
     tone: "rust",
   },
   {
-    id: "3bhk",
-    name: "3 BHK Jodi",
-    configuration: "3 BHK (Jodi)",
+    id: "jodi",
+    name: "1+1 Jodi",
+    configuration: "1+1 Jodi",
     area: "847",
     summary: "Two adjoining homes joined into one generous family residence.",
     points: ["Three bedrooms, largest 16′1″ × 11′0″", "Kitchen 9′10″ × 9′4″", "Three toilets"],
@@ -239,11 +239,11 @@ export const FAQS = [
   },
   {
     q: "Which home sizes are available?",
-    a: "Studio (1 RK) homes of 257 sq.ft, 1 BHK homes from 407 to 428 sq.ft, 2 BHK homes from 575 to 675 sq.ft and 3 BHK Jodi homes of 847 sq.ft. Areas are carpet areas as marked on the architect's plans.",
+    a: "Studio (1 RK) homes of 257 sq.ft, 1 BHK homes from 407 to 428 sq.ft, 2 BHK homes from 575 to 675 sq.ft and 1+1 Jodi flats of 847 sq.ft. Areas are carpet areas as marked on the architect's plans.",
   },
   {
     q: "What is a Jodi home?",
-    a: "Two adjoining homes on the same floor combined into one. At Jenix Heights, two 1 BHK homes join to form a 3 BHK of 847 sq.ft, with three bedrooms and a larger kitchen.",
+    a: "Two adjoining homes on the same floor combined into one. At Jenix Heights, two 1 BHK homes join to form a 1+1 Jodi flat of 847 sq.ft, with three bedrooms and a larger kitchen.",
   },
   {
     q: "What amenities does the building have?",

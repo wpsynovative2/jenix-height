@@ -6,7 +6,7 @@ import { headingClass } from "@/lib/ui";
 
 const FACTS = [
   { value: "23", label: "storeys above Mahim West" },
-  { value: "257–847", label: "sq.ft carpet, studio to 3 BHK" },
+  { value: "257–847", label: "sq.ft carpet, studio to 1+1 Jodi" },
   { value: "3", label: "lifts on every floor" },
   { value: "0.5 km", label: "to Mahim railway station" },
 ];
@@ -26,15 +26,14 @@ export function Overview() {
           <Image src={wordmark} alt="Jenix" sizes="(min-width: 768px) 600px, 80vw" className="block h-auto w-full" />
         </div>
         <h2 data-reveal="title" className={`${headingClass} mx-auto mt-10 max-w-4xl text-cocoa-soft [--reveal-delay:0.35s]`}>
-          A visionary legacy, rising with timeless stature
+          Timeless stature, rising higher
         </h2>
         <p
           data-reveal="up"
           className="mx-auto mt-7 max-w-[40rem] text-[15.5px] leading-[1.85] text-cocoa-soft [--reveal-delay:0.5s] md:text-[17px]"
         >
-          Rising 23 storeys above Mahim, Jenix Heights presents a new vision of contemporary architecture. Its
-          distinctive form, brought to life through fluid and graceful curves, creates an architectural expression
-          that celebrates the art of living.
+          A new way to look at home, Jenix Heights is shaped by fluid, graceful curves, an architecture that
+          celebrates the art of living.
         </p>
       </div>
 
