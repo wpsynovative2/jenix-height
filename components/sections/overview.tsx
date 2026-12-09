@@ -6,7 +6,7 @@ import { headingClass } from "@/lib/ui";
 
 const FACTS = [
   { value: "23", label: "storeys above Mahim West" },
-  { value: "257–847", label: "sq.ft carpet, studio to 1+1 Jodi" },
+  { value: "407–847", label: "sq.ft carpet, 1 BHK to 1+1 Jodi" },
   { value: "3", label: "lifts on every floor" },
   { value: "0.5 km", label: "to Mahim railway station" },
 ];

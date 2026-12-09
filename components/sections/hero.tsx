@@ -42,7 +42,7 @@ export function Hero() {
             </h1>
             <div className="mx-auto mt-6 h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent" />
             <p className="mx-auto mt-6 max-w-sm text-[15px] leading-[1.75] text-cocoa-soft">
-              From studio to 1+1 BHK Jodi sea-view residences, two minutes from Mahim station.
+              1 BHK and 1+1 Jodi (3 BHK) sea-view residences, two minutes from Mahim station.
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <EnquiryButton intent="general" source="hero" className={btn.primary}>

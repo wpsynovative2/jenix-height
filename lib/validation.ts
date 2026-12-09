@@ -3,13 +3,7 @@
  * same rules apply on both sides.
  */
 
-export const CONFIGURATION_OPTIONS = [
-  "Studio (1 RK)",
-  "1 BHK",
-  "2 BHK",
-  "1+1 Jodi",
-  "Not sure yet",
-] as const;
+export const CONFIGURATION_OPTIONS = ["1 BHK", "1+1 Jodi (3 BHK)", "Not sure yet"] as const;
 
 export type ConfigurationOption = (typeof CONFIGURATION_OPTIONS)[number];
 

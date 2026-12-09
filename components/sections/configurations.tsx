@@ -39,17 +39,17 @@ export function Configurations() {
       <div className="mx-auto max-w-7xl px-6 md:px-10">
         <div className="grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-end">
           <h2 data-reveal="title" className={`${headingClass} max-w-md text-cocoa-soft`}>
-            Four ways to call it home
+            Two ways to call it home
           </h2>
           <p data-reveal="up" className="[--reveal-delay:0.2s] max-w-lg text-[15.5px] leading-[1.85] text-cocoa-soft md:justify-self-end md:text-base">
-            Carpet areas from 257 to 847 sq.ft. Prices depend on the floor and layout, so ask us for the current price
+            Carpet areas from 407 to 847 sq.ft. Prices depend on the floor and layout, so ask us for the current price
             list.
           </p>
         </div>
 
         <ul
           data-reveal="stagger"
-          className="mt-14 grid gap-5 [--reveal-child:reveal-rise] [--reveal-duration:1.3s] [--reveal-step:0.14s] sm:grid-cols-2 lg:grid-cols-4"
+          className="mx-auto mt-14 grid max-w-3xl gap-5 [--reveal-child:reveal-rise] [--reveal-duration:1.3s] [--reveal-step:0.14s] sm:grid-cols-2"
         >
           {CONFIGURATIONS.map((config) => {
             const tone = TONES[config.tone];
