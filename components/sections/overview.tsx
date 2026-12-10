@@ -5,10 +5,10 @@ import { CountUp } from "@/components/count-up";
 import { headingClass } from "@/lib/ui";
 
 const FACTS = [
-  { value: "23", label: "storeys above Mahim West" },
-  { value: "407–847", label: "sq.ft carpet, 1 BHK to 1+1 Jodi" },
-  { value: "3", label: "lifts on every floor" },
-  { value: "0.5 km", label: "to Mahim railway station" },
+  { value: "23", label: "storeys of sea-view homes" },
+  { value: "407–847", label: "sq.ft carpet area, 1 BHK to 1+1 Jodi" },
+  { value: "3", label: "high-speed lifts" },
+  { value: "500 m", label: "from Mahim railway station" },
 ];
 
 export function Overview() {

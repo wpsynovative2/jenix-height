@@ -110,7 +110,7 @@ export const PLAN_OPTIONS: PlanOption[] = [
   {
     id: "jodi",
     name: "Jodi floor",
-    mix: "Two 1 BHK homes and a 1+1 Jodi (3 BHK)",
+    mix: "Two 1 BHK homes and a 1+1 Jodi flat",
     image: jodiPlan,
     units: [
       {
@@ -136,7 +136,7 @@ export const PLAN_OPTIONS: PlanOption[] = [
       {
         no: "03",
         type: "1+1 Jodi",
-        configuration: "1+1 Jodi (3 BHK)",
+        configuration: "1+1 Jodi",
         carpet: 847,
         rooms: [r("Living and dining", "10′1″ × 13′3″"), r("Kitchen (avg.)", "9′10″ × 9′4″"), r("Bedroom", "16′1″ × 11′0″"), r("Bedroom", "12′4″ × 7′9″"), r("Bedroom", "10′4″ × 8′10″"), r("Toilet", "6′9″ × 3′9″"), r("Toilet", "6′8″ × 3′9″"), r("Toilet", "7′0″ × 3′7″")],
         points: BLOCK.AB,

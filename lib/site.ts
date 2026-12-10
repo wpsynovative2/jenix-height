@@ -6,7 +6,7 @@ export const SITE = {
   name: "Jenix Heights",
   tagline: "Premium living elevated",
   description:
-    "Jenix Heights is a 23-storey residential landmark in Mahim West, Mumbai, with 1 BHK homes and 1+1 Jodi (3 BHK) flats, a rooftop pool and café, two minutes from Mahim railway station.",
+    "Jenix Heights is a 23-storey residential landmark in Mahim West, Mumbai, with 1 BHK homes and 1+1 Jodi flats, a rooftop pool and café, two minutes from Mahim railway station.",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
 
   phones: [

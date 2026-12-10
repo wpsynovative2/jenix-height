@@ -49,7 +49,7 @@ export function FloorPlans() {
             Floor plans
           </h2>
           <p data-reveal="up" className="[--reveal-delay:0.2s] max-w-lg text-[15.5px] leading-[1.85] text-cocoa-soft md:justify-self-end md:text-base">
-            The typical floor has four 1 BHK homes. On the Jodi floor, two of them join into a 3 BHK. Choose a
+            The typical floor has four 1 BHK homes. On the Jodi floor, two of them join into a 1+1 Jodi flat. Choose a
             layout, then select a unit to see its rooms and carpet area.
           </p>
         </div>

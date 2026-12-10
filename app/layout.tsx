@@ -17,7 +17,7 @@ const cormorant = Cormorant_Garamond({
   display: "swap",
 });
 
-const title = "Jenix Heights, Mahim West | 1 BHK and 1+1 Jodi (3 BHK) Sea-View Homes";
+const title = "Jenix Heights, Mahim West | 1 BHK and 1+1 Jodi Sea-View Homes";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     "Mahim West flats",
     "1 BHK in Mahim",
     "1+1 Jodi Mahim",
-    "3 BHK Jodi in Mahim",
+    "Jodi flats in Mahim",
     "new launch Mahim",
     "sea view flats Mumbai",
     "Alif Constructions",
